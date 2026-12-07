@@ -17,17 +17,17 @@
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
     "geist": "^1.9.2",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@oxlint/plugins": "1.93.0",
+    "@oxlint/plugins": "1.96.0",
     "@tailwindcss/turbopack": "4.3.5",
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "oxlint": "1.93.0",
+    "oxlint": "1.96.0",
     "tailwindcss": "4.3.5",
     "typescript": "^5"
   },
