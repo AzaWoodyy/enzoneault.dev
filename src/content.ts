@@ -138,7 +138,7 @@ export const projects: readonly Project[] = [
   {
     name: "Farsight",
     description: "Un agent de recherche en langage naturel sur les données esport de League of Legends.",
-    stack: "Next.js · AI SDK · SQLite",
+    stack: "Next.js · AI SDK · Postgres · R2",
     href: "https://github.com/AzaWoodyy/farsight",
     site: "https://askfarsight.com",
   },
